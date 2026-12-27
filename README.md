@@ -19,6 +19,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 
 - [13F Insight](https://13finsight.com/) - Track institutional investor 13F holdings with AI-powered analysis, position change alerts, and filing summaries.
 - [WhaleWisdom](https://whalewisdom.com/) - 13F filing tracker with historical data, top holders, and portfolio analytics.
+- [HOLDER.TOP](https://holder.top/en/) - Top institutional holders from SEC 13F filings (8,917 managers, $74.05T), plus 13D/G stakes and Form 4 insider trades; every figure links back to its EDGAR original.
 - [Fintel](https://fintel.io/) - Institutional ownership data, insider trading, short interest, and 13F filings.
 - [Whaletrace](https://www.whaletrace.com/) - Visual 13F filing tracker for following hedge fund portfolios.
 - [HoldingsChannel](https://www.holdingschannel.com/) - Top institutional holders and 13F analysis.
